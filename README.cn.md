@@ -23,6 +23,16 @@ x install pyenv-installer
 | Python | 52 | 0 | 7 | 1 |
 | Sh | 36 | 6 | 9 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **3 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/pyenv/pyenv-installer>
@@ -40,12 +50,12 @@ x install pyenv-installer
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 1 | 0 | 0 | 1 |
-| 90d | 2026-08-30 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last180d | 2026-06-01 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 360d | 2025-12-03 | 0 | 1 | 1 | 1 | 1 | 1 |
-| last720d | 2024-12-08 | 0 | 4 | 1 | 4 | 5 | 5 |
+| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 1 | 0 | 0 | 1 |
+| 90d | 2026-08-31 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last180d | 2026-06-02 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 360d | 2025-12-04 | 0 | 1 | 1 | 1 | 1 | 1 |
+| last720d | 2024-12-09 | 0 | 4 | 1 | 4 | 5 | 5 |
 
 ## 改进这些数据
 
@@ -56,4 +66,4 @@ pyenv-installer 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:19:22Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T08:39:06Z._
