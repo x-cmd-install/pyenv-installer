@@ -40,22 +40,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,128 · **Forks**: 455 · **Open issues**: 92 · **Contributors**: 41
+- **Stars**: 4,128 · **Forks**: 454 · **Open issues**: 93 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 47 · **Open PRs**: 3 · **Closed issues**: 82 · **Open issues**: 10 · **Commits**: 155
+- **Releases**: 0 · **Merged PRs**: 47 · **Open PRs**: 3 · **Closed issues**: 82 · **Open issues**: 11 · **Commits**: 155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-09-19 | 0 | 1 | 3 | 0 | 1 | 1 |
-| last180d | 2026-06-21 | 0 | 1 | 3 | 0 | 1 | 1 |
-| 360d | 2025-12-23 | 0 | 1 | 3 | 1 | 2 | 1 |
-| last720d | 2024-12-28 | 0 | 4 | 3 | 4 | 5 | 5 |
+| 30d | 2026-11-19 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 3 | 0 | 2 | 0 |
+| 90d | 2026-09-20 | 0 | 1 | 3 | 0 | 2 | 1 |
+| last180d | 2026-06-22 | 0 | 1 | 3 | 0 | 2 | 1 |
+| 360d | 2025-12-24 | 0 | 1 | 3 | 1 | 3 | 1 |
+| last720d | 2024-12-29 | 0 | 4 | 3 | 4 | 6 | 5 |
 
 ## Improve this data
 
@@ -66,4 +66,4 @@ Install metadata for pyenv-installer lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:47:23Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:10:20Z._
